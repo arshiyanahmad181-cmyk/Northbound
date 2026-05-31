@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NORTHBOUND — a fine-art landscape photography series from Northern Pakistan: the Karakoram, Himalaya and Hindu Kush." />
+  <title>NORTHBOUND — Landscapes of Northern Pakistan</title>
+
+  <!-- =================================================================
+       GOOGLE FONTS (only external font dependency)
+       Cormorant Garamond = cinematic display serif
+       Jost               = clean geometric sans for UI / body
+  ================================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- =================================================================
+       █ HOW TO CUSTOMIZE
+       ─────────────────────────────────────────────────────────────
+       • PHOTOS: every shot is a normal <img>. Replace the src with your
+         OWN photo to make this a real portfolio. (These demo images are
+         Creative-Commons photos from Wikimedia Commons — credited in the
+         footer — and should be swapped for your licensed/own work.)
+       • CAPTIONS: edit the <h2> (location), .region and .desc for each
+         <article class="shot">.
+       • BRAND: search "NORTHBOUND" to rename. Contact = the WhatsApp /
+         email links in #contact and the footer.
+       • COLOURS: tweak the CSS variables in :root.
+  ================================================================== -->
+
+  <!-- Scroll-progress bar (fills as you scroll) -->
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- ============================ NAV ============================ -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand">NORTHBOUND</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">About</a></li>      </ul>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ============================ HERO ============================ -->
+  <header id="top" class="hero">
+    <!-- Ken-Burns slow-zoom background image (K2) -->
+    <div class="hero-bg" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Chogori.jpg/1920px-Chogori.jpg')"></div>
+    <div class="hero-veil"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">Northern Pakistan · Karakoram — Himalaya — Hindu Kush</p>
+      <h1 class="hero-title">NORTHBOUND</h1>
+      <p class="hero-tag">Chasing light across the roof of the world.</p>
+      <a href="#about" class="hero-scroll">Begin the ascent <span>↓</span></a>
+    </div>
+    <span class="hero-credit">K2 · 8,611 m — the second-highest peak on Earth</span>
+  </header>
+
+  <!-- ============================ ABOUT ============================ -->
+  <section id="about" class="intro">
+    <div class="wrap">
+      <p class="eyebrow reveal">The Series</p>
+      <h2 class="intro-lead reveal">
+        Where three of the world's mightiest ranges collide, the earth rises
+        into a cathedral of ice, stone and impossible colour.
+      </h2>
+      <p class="intro-body reveal">
+        The far north of Pakistan is a land of eight-thousand-metre giants,
+        glacier-fed lakes the colour of gemstones, and valleys that feel
+        untouched by time. <em>Northbound</em> is a love letter to that
+        landscape — ten frames from the Karakoram, the Himalaya and the
+        Hindu Kush.
+      </p>
+
+      <div class="stats">
+        <div class="stat reveal"><span class="num" data-count="5">0</span><p>of the 14 eight-thousanders rise here</p></div>
+        <div class="stat reveal"><span class="num" data-count="3">0</span><p>great mountain ranges, one horizon</p></div>
+        <div class="stat reveal"><span class="num" data-count="10">0</span><p>places in this collection</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= COLLECTION ========================= -->
+  <main id="collection" class="collection">
+
+    <!-- 01 -->
+    <article class="shot reveal">
+      <figure class="shot-media"><img loading="lazy" alt="Turquoise Attabad Lake in the Hunza valley with boats"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Attabad_Lake_In_autumn.png/1920px-Attabad_Lake_In_autumn.png" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">01</span>
+        <h2>Attabad Lake</h2>
+        <p class="region">Hunza · Gilgit-Baltistan</p>
+        <p class="desc">Born from a catastrophic 2010 landslide that dammed the Hunza River, this surreal turquoise lake drowned whole villages and a stretch of the Karakoram Highway. Today, boats drift quietly where the road once ran.</p>
+      </div>
+    </article>
+
+    <!-- 02 -->
+    <article class="shot reveal flip">
+      <figure class="shot-media"><img loading="lazy" alt="The jagged Passu Cones rising above the Hunza river"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Pasu_cones.jpg/1920px-Pasu_cones.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">02</span>
+        <h2>Passu Cones</h2>
+        <p class="region">Gojal · Upper Hunza</p>
+        <p class="desc">The serrated "Cathedral" of Tupopdan (6,106 m) — arguably the most photographed skyline in Pakistan — soaring in a wall of spires above the Karakoram Highway and the braided Hunza River.</p>
+      </div>
+    </article>
+
+    <!-- 03 -->
+    <article class="shot reveal">
+      <figure class="shot-media"><img loading="lazy" alt="Green alpine meadow of Fairy Meadows beneath snow-capped Nanga Parbat"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Fairy_Meadows%2C_Pakistan.jpg/1920px-Fairy_Meadows%2C_Pakistan.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">03</span>
+        <h2>Fairy Meadows</h2>
+        <p class="region">Diamer · Gilgit-Baltistan</p>
+        <p class="desc">A storybook alpine meadow at 3,300 m, reached by one of the world's most dangerous jeep tracks and a forest trek. It opens, without warning, onto the classic north face of Nanga Parbat.</p>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="shot reveal flip">
+      <figure class="shot-media"><img loading="lazy" alt="Snow-covered Nanga Parbat massif rising beyond barren foothills"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Nanga_Parbat_From_KKH.jpg/1920px-Nanga_Parbat_From_KKH.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">04</span>
+        <h2>Nanga Parbat</h2>
+        <p class="region">Diamer · Gilgit-Baltistan</p>
+        <p class="desc">The "Killer Mountain" (8,126 m) — ninth-highest on Earth and the great western pillar of the Himalaya — rising in cloud beyond the dust-grey foothills of the Karakoram Highway.</p>
+      </div>
+    </article>
+
+    <!-- 05 -->
+    <article class="shot reveal">
+      <figure class="shot-media"><img loading="lazy" alt="The pyramid of K2 with climbing tents at its base"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Chogori.jpg/1920px-Chogori.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">05</span>
+        <h2>K2</h2>
+        <p class="region">Karakoram · Gilgit-Baltistan</p>
+        <p class="desc">At 8,611 m, the second-highest mountain on the planet — and the most coveted, most feared climb of all. Seen here from Concordia, expedition tents dwarfed to bright specks at its foot.</p>
+      </div>
+    </article>
+
+    <!-- ── Parallax interlude ── -->
+    <section class="interlude" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/An_autumnal_view_of_Skardu%27s_skyline.jpg/1920px-An_autumnal_view_of_Skardu%27s_skyline.jpg')">
+      <div class="interlude-veil"></div>
+      <p class="interlude-quote reveal">"There are no foreign lands. It is the traveller only who is foreign."</p>
+    </section>
+
+    <!-- 06 -->
+    <article class="shot reveal flip">
+      <figure class="shot-media"><img loading="lazy" alt="The Indus river winding past Skardu with autumn trees and cloudy peaks"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/An_autumnal_view_of_Skardu%27s_skyline.jpg/1920px-An_autumnal_view_of_Skardu%27s_skyline.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">06</span>
+        <h2>Skardu</h2>
+        <p class="region">Baltistan · Gilgit-Baltistan</p>
+        <p class="desc">Gateway to the high Karakoram, where the Indus braids past cold-desert sand dunes and groves of poplar blaze gold each autumn beneath cloud-draped peaks.</p>
+      </div>
+    </article>
+
+    <!-- 07 -->
+    <article class="shot reveal">
+      <figure class="shot-media"><img loading="lazy" alt="The Bara Pani stream crossing the green Deosai plains"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Deosai_-_Bara_Pani.jpg/1920px-Deosai_-_Bara_Pani.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">07</span>
+        <h2>Deosai Plains</h2>
+        <p class="region">Skardu / Astore</p>
+        <p class="desc">The "Land of Giants" — among the highest plateaus on Earth at ~4,100 m. In summer its rolling grasslands erupt with wildflowers and shelter the elusive Himalayan brown bear.</p>
+      </div>
+    </article>
+
+    <!-- 08 -->
+    <article class="shot reveal flip">
+      <figure class="shot-media"><img loading="lazy" alt="The vivid blue alpine lake in Naltar valley"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Blue_Lake_2%2C_Naltar%2C_Gilgit_Baltistan.jpg/1920px-Blue_Lake_2%2C_Naltar%2C_Gilgit_Baltistan.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">08</span>
+        <h2>Naltar Blue Lake</h2>
+        <p class="region">Naltar Valley · near Gilgit</p>
+        <p class="desc">An impossibly blue alpine lake cradled in pine forest and scree, hidden in a valley otherwise famous for its winter ski slopes.</p>
+      </div>
+    </article>
+
+    <!-- 09 -->
+    <article class="shot reveal">
+      <figure class="shot-media"><img loading="lazy" alt="Snow-capped Rakaposhi behind golden autumn poplar trees"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Rakaposhi_%26_Autumn.jpg/1920px-Rakaposhi_%26_Autumn.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">09</span>
+        <h2>Rakaposhi</h2>
+        <p class="region">Nagar · Gilgit-Baltistan</p>
+        <p class="desc">"The Shining Wall" (7,788 m) climbs almost six vertical kilometres above the valley floor — one of the greatest uninterrupted rises on Earth — here glowing behind autumn poplars.</p>
+      </div>
+    </article>
+
+    <!-- 10 -->
+    <article class="shot reveal flip">
+      <figure class="shot-media"><img loading="lazy" alt="Carved wooden windows of Baltit Fort framing the Hunza valley"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Baltit_Fort%2C_Karimabad%2C_Hunza_I.jpg/1920px-Baltit_Fort%2C_Karimabad%2C_Hunza_I.jpg" /></figure>
+      <div class="shot-info">
+        <span class="shot-num">10</span>
+        <h2>Baltit Fort</h2>
+        <p class="region">Karimabad · Hunza</p>
+        <p class="desc">A 700-year-old fort, once the seat of the Mirs of Hunza. Its carved Balti-Tibetan windows frame a view that has watched over the valley for centuries.</p>
+      </div>
+    </article>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer>
+    <div class="footer-inner">
+      <a href="#top" class="brand">NORTHBOUND</a>
+      <ul class="foot-nav">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">About</a></li>      </ul>
+    </div>
+    <p class="footer-fine">
+      © <span id="year">2026</span> NORTHBOUND · Designed &amp; built by Arshiyan Ahmad.<br />
+      Demo photographs courtesy of Wikimedia Commons contributors (CC-licensed) — replace with your own work for a live portfolio.
+    </p>
+  </footer>
+
+  <!-- ============================ LIGHTBOX ============================ -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <!-- =================================================================
+       ████████████████  ALL CSS  ████████████████
+  ================================================================== -->
+  <style>
+    :root {
+      --bg:     #0b0c0e;     /* deep cinematic black   */
+      --bg-2:   #101216;     /* panels                 */
+      --ink:    #ece8df;     /* primary text           */
+      --muted:  #8b8f98;     /* secondary text         */
+      --gold:   #c9a86a;     /* refined accent         */
+      --line:   rgba(236,232,223,.14);
+      --ease:   cubic-bezier(.19,1,.22,1);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--ink); font-family: 'Jost', system-ui, sans-serif; font-weight: 300; line-height: 1.75; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .wrap { width: min(1080px, 88%); margin-inline: auto; }
+    em { font-style: italic; color: var(--gold); }
+
+    h1, h2, .brand, .hero-title, .interlude-quote { font-family: 'Cormorant Garamond', serif; font-weight: 500; letter-spacing: .01em; }
+
+    .eyebrow { font-size: .72rem; letter-spacing: .42em; text-transform: uppercase; color: var(--gold); margin-bottom: 22px; }
+
+    /* ---------- scroll progress ---------- */
+    #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, var(--gold), #efe2c4); z-index: 200; transition: width .1s linear; }
+
+    /* ---------- nav ---------- */
+    #nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 150; transition: background .5s var(--ease), padding .5s var(--ease), border-color .5s; border-bottom: 1px solid transparent; }
+    .nav-inner { width: min(1300px, 92%); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; padding: 26px 0; transition: padding .5s var(--ease); }
+    #nav.solid { background: rgba(11,12,14,.82); backdrop-filter: blur(12px); border-color: var(--line); }
+    #nav.solid .nav-inner { padding: 15px 0; }
+    .brand { font-size: 1.4rem; letter-spacing: .26em; }
+    .nav-links { display: flex; gap: 40px; list-style: none; }
+    .nav-links a { font-size: .76rem; letter-spacing: .22em; text-transform: uppercase; color: var(--ink); opacity: .82; position: relative; transition: opacity .3s; }
+    .nav-links a::after { content: ''; position: absolute; left: 0; bottom: -7px; width: 0; height: 1px; background: var(--gold); transition: width .4s var(--ease); }
+    .nav-links a:hover { opacity: 1; }
+    .nav-links a:hover::after { width: 100%; }
+    .burger { display: none; flex-direction: column; gap: 6px; background: none; border: 0; cursor: pointer; z-index: 160; }
+    .burger span { width: 26px; height: 1.5px; background: var(--ink); transition: .35s var(--ease); }
+    .burger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .burger.open span:nth-child(2) { opacity: 0; }
+    .burger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+    /* ---------- hero ---------- */
+    .hero { position: relative; height: 100vh; min-height: 620px; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .hero-bg { position: absolute; inset: -4%; background-size: cover; background-position: center 30%; animation: kenburns 26s var(--ease) infinite alternate; will-change: transform; }
+    @keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.16); } }
+    .hero-veil { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, rgba(11,12,14,.18), rgba(11,12,14,.62) 75%), linear-gradient(rgba(11,12,14,.45), rgba(11,12,14,.35)); }
+    .hero-content { position: relative; z-index: 2; padding: 0 20px; }
+    .hero-kicker { font-size: .74rem; letter-spacing: .34em; text-transform: uppercase; color: rgba(236,232,223,.85); margin-bottom: 26px; animation: rise 1.2s var(--ease) both .2s; }
+    .hero-title { font-size: clamp(3.8rem, 16vw, 12rem); line-height: .92; letter-spacing: .08em; text-shadow: 0 4px 60px rgba(0,0,0,.5); animation: rise 1.4s var(--ease) both .35s; }
+    .hero-tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.2rem, 3vw, 1.9rem); color: var(--ink); margin-top: 10px; animation: rise 1.4s var(--ease) both .55s; }
+    .hero-scroll { display: inline-block; margin-top: 42px; font-size: .74rem; letter-spacing: .26em; text-transform: uppercase; color: var(--ink); border: 1px solid var(--line); padding: 14px 28px; border-radius: 40px; transition: all .4s var(--ease); animation: rise 1.4s var(--ease) both .75s; }
+    .hero-scroll span { display: inline-block; margin-left: 6px; animation: bob 1.8s infinite; }
+    .hero-scroll:hover { background: var(--gold); color: #15130d; border-color: var(--gold); }
+    .hero-credit { position: absolute; bottom: 26px; right: 30px; z-index: 2; font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(236,232,223,.6); }
+    @keyframes rise { from { opacity: 0; transform: translateY(34px); } to { opacity: 1; transform: none; } }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+
+    /* ---------- intro ---------- */
+    .intro { padding: clamp(90px, 16vh, 200px) 0; text-align: center; }
+    .intro-lead { font-size: clamp(1.7rem, 4.2vw, 3.1rem); line-height: 1.25; max-width: 18ch; margin: 0 auto 30px; }
+    .intro-body { max-width: 620px; margin: 0 auto; color: var(--muted); font-size: 1.08rem; }
+    .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(30px, 7vw, 90px); margin-top: 70px; }
+    .stat .num { font-family: 'Cormorant Garamond', serif; font-size: 3.4rem; color: var(--gold); display: block; line-height: 1; }
+    .stat p { color: var(--muted); font-size: .82rem; letter-spacing: .04em; max-width: 16ch; margin: 10px auto 0; }
+
+    /* ---------- collection ---------- */
+    .collection { width: min(1240px, 92%); margin: 0 auto; padding-bottom: 40px; }
+    .shot { display: grid; grid-template-columns: 1.12fr .88fr; gap: clamp(28px, 5vw, 80px); align-items: center; margin-bottom: clamp(80px, 13vh, 170px); }
+    .shot-media { overflow: hidden; border-radius: 2px; position: relative; box-shadow: 0 40px 90px -40px rgba(0,0,0,.9); }
+    .shot-media img { width: 100%; height: clamp(340px, 56vh, 620px); object-fit: cover; transform: scale(1.18); transition: transform 1.6s var(--ease), filter 1.6s var(--ease); filter: saturate(.92); cursor: zoom-in; }
+    .shot.in .shot-media img { transform: scale(1); }
+    .shot-media:hover img { transform: scale(1.06); filter: saturate(1.05); }
+    .shot.flip .shot-media { order: 2; }
+    .shot-info { position: relative; }
+    .shot-num { font-family: 'Cormorant Garamond', serif; font-size: 5rem; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(201,168,106,.5); display: block; margin-bottom: 6px; }
+    .shot-info h2 { font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.05; }
+    .region { font-size: .74rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin: 14px 0 22px; }
+    .desc { color: var(--muted); font-size: 1.05rem; max-width: 46ch; }
+
+    /* ---------- parallax interlude ---------- */
+    .interlude { position: relative; height: 78vh; min-height: 440px; margin: clamp(20px,5vh,60px) 0 clamp(80px,13vh,170px); background-size: cover; background-position: center; background-attachment: fixed; display: flex; align-items: center; justify-content: center; text-align: center; border-radius: 2px; overflow: hidden; }
+    .interlude-veil { position: absolute; inset: 0; background: linear-gradient(rgba(11,12,14,.55), rgba(11,12,14,.62)); }
+    .interlude-quote { position: relative; z-index: 2; font-style: italic; font-size: clamp(1.5rem, 4vw, 3rem); color: var(--ink); max-width: 20ch; padding: 0 24px; line-height: 1.3; }
+
+    /* ---------- footer ---------- */
+    footer { border-top: 1px solid var(--line); padding: 60px 0 40px; text-align: center; }
+    .footer-inner { width: min(1080px,88%); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    .footer-inner .brand { font-size: 1.25rem; }
+    .foot-nav { display: flex; gap: 28px; list-style: none; }
+    .foot-nav a { font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); transition: color .3s; }
+    .foot-nav a:hover { color: var(--gold); }
+    .footer-fine { color: rgba(139,143,152,.7); font-size: .76rem; letter-spacing: .03em; margin-top: 34px; line-height: 1.9; }
+
+    /* ---------- lightbox ---------- */
+    .lightbox { position: fixed; inset: 0; z-index: 300; background: rgba(7,8,10,.96); display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity .4s var(--ease); }
+    .lightbox.open { opacity: 1; pointer-events: auto; }
+    .lb-figure { max-width: 90vw; max-height: 88vh; text-align: center; transform: scale(.96); transition: transform .4s var(--ease); }
+    .lightbox.open .lb-figure { transform: scale(1); }
+    .lb-figure img { max-width: 90vw; max-height: 78vh; object-fit: contain; margin: 0 auto; box-shadow: 0 30px 80px rgba(0,0,0,.7); }
+    .lb-figure figcaption { margin-top: 18px; font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--ink); }
+    .lb-figure figcaption small { display: block; font-family: 'Jost', sans-serif; font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-top: 6px; }
+    .lb-close { position: absolute; top: 24px; right: 30px; background: none; border: 0; color: var(--ink); font-size: 2.4rem; line-height: 1; cursor: pointer; opacity: .8; transition: opacity .3s, transform .3s; }
+    .lb-close:hover { opacity: 1; transform: rotate(90deg); }
+    .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--ink); font-size: 3rem; cursor: pointer; opacity: .6; padding: 20px; transition: opacity .3s; }
+    .lb-nav:hover { opacity: 1; }
+    .lb-prev { left: 14px; } .lb-next { right: 14px; }
+
+    /* ---------- scroll reveal ---------- */
+    .reveal { opacity: 0; transform: translateY(46px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* ---------- responsive ---------- */
+    @media (max-width: 860px) {
+      .nav-links { position: fixed; inset: 0 0 0 auto; width: min(76%, 320px); flex-direction: column; justify-content: center; align-items: center; gap: 34px; background: rgba(9,10,12,.97); backdrop-filter: blur(14px); transform: translateX(100%); transition: transform .5s var(--ease); border-left: 1px solid var(--line); }
+      .nav-links.open { transform: translateX(0); }
+      .burger { display: flex; }
+      .shot { grid-template-columns: 1fr; gap: 26px; }
+      .shot.flip .shot-media { order: 0; }
+      .shot-media img { height: 56vh; }
+      .interlude { background-attachment: scroll; }
+    }
+    @media (max-width: 520px) {
+      .contact-actions { flex-direction: column; }
+      .hero-credit { right: 50%; transform: translateX(50%); text-align: center; }
+    }
+
+    /* ---------- reduced motion ---------- */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+      .shot-media img { transform: none; }
+    }
+  </style>
+
+  <!-- =================================================================
+       ████████████████  ALL JAVASCRIPT  ████████████████
+  ================================================================== -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* 1) Scroll progress bar + nav background (one rAF-throttled handler) */
+    const nav = document.getElementById('nav');
+    const bar = document.getElementById('progress');
+    let ticking = false;
+    function onScroll() {
+      const h = document.documentElement;
+      const scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight);
+      bar.style.width = (scrolled * 100) + '%';
+      nav.classList.toggle('solid', h.scrollTop > 60);
+      ticking = false;
+    }
+    addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+    onScroll();
+
+    /* 2) Mobile menu */
+    const burger = document.getElementById('burger');
+    const links  = document.getElementById('navLinks');
+    burger.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open'); burger.classList.remove('open');
+    }));
+
+    /* 3) Scroll-reveal — adds .in when an element enters the viewport */
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          if (e.target.classList.contains('stat')) countUp(e.target.querySelector('.num'));
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.18 });
+    document.querySelectorAll('.reveal, .shot').forEach(el => io.observe(el));
+
+    /* 4) Stat counters */
+    function countUp(el) {
+      if (!el) return;
+      const target = +el.dataset.count, dur = 1100, t0 = performance.now();
+      (function step(now) {
+        const p = Math.min((now - t0) / dur, 1);
+        el.textContent = Math.round(p * target);
+        if (p < 1) requestAnimationFrame(step);
+      })(t0);
+    }
+
+    /* 5) Lightbox — build a list from the gallery, open on click, navigate */
+    const shots = [...document.querySelectorAll('.shot')].map(s => ({
+      src: s.querySelector('img').src,
+      title: s.querySelector('h2').textContent,
+      region: s.querySelector('.region').textContent
+    }));
+    const lb = document.getElementById('lightbox'),
+          lbImg = document.getElementById('lbImg'),
+          lbCap = document.getElementById('lbCap');
+    let idx = 0;
+    function show(i) {
+      idx = (i + shots.length) % shots.length;
+      const s = shots[idx];
+      lbImg.src = s.src; lbImg.alt = s.title;
+      lbCap.innerHTML = s.title + '<small>' + s.region + '</small>';
+    }
+    function open(i) { show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function close() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+    document.querySelectorAll('.shot-media img').forEach((img, i) =>
+      img.addEventListener('click', () => open(i)));
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', () => show(idx - 1));
+    document.getElementById('lbNext').addEventListener('click', () => show(idx + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(idx - 1);
+      if (e.key === 'ArrowRight') show(idx + 1);
+    });
+
+    /* 6) Footer year */
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+  </script>
+</body>
+</html>
